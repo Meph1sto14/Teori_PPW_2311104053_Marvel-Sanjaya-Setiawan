@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shop - Registrasi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        
+        #container {
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            box-sizing: border-box;
+        }
+
+        /* HEADER */
+        #header {
+            background: #2c3e50;
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 2em;
+            box-sizing: border-box;
+        }
+        
+        #header h1 {
+            margin: 0;
+        }
+
+        /* MENU */
+        #menu {
+            background: #3498db;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        #menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: background-color 0.3s, padding 0.2s;
+            padding: 10px 15px;
+            border-radius: 4px;
+        }
+        
+        #menu a:hover {
+            background-color: #2980b9;
+        }
+        
+        /* KONTEN UTAMA */
+        .main-content {
+            display: flex;
+            gap: 20px;
+            padding: 20px 40px;
+            box-sizing: border-box;
+        }
+        
+        #l-side {
+            flex: 1.2; /* sekitar 35% */
+            background: #ecf0f1;
+            text-align: center;
+            color: #333;
+            padding: 20px;
+            box-sizing: border-box;
+            border-radius: 8px;
+        }
+
+        #l-side img {
+            max-width: 80%;   /* dikecilkan jadi 80% */
+            height: auto;
+            margin-top: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        
+        #r-side {
+            flex: 2; /* sekitar 65% */
+            background: #ffffff;
+            color: #333;
+            padding: 20px 40px;
+            box-sizing: border-box;
+            border-radius: 8px;
+        }
+        
+        #footer {
+            background: #2c3e50;
+            height: 60px;
+            text-align: center;
+            color: white;
+            padding-top: 20px;
+            box-sizing: border-box;
+            width: 100%;
+            margin-top: 20px;
+        }
+        
+        /* FORM */
+        .form-group {
+            margin-bottom: 15px;
+            max-width: 550px; /* form agak kecil */
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="date"],
+        .form-group input[type="tel"],
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #3498db;
+            outline: none;
+        }
+
+        .radio-group label {
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        .btn-submit {
+            background-color: #3498db;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        
+        .btn-submit:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <!-- HEADER -->
+        <div id="header">
+            <h1>Toko Online Keren</h1>
+        </div>
+      
+        <!-- MENU -->
+        <div id="menu">
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="member.html">Member</a>
+            <a href="registrasi.html">Registrasi</a>
+        </div>
+      
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+            <div id="l-side">
+                <h2>Selamat Datang!</h2>
+                <p>Silakan isi form di samping untuk menjadi member kami.</p>
+                <img src="https://image2url.com/images/1759722582056-f651075d-3a5b-42ac-a8ec-bcd9c447b21b.jpg" alt="Placeholder Image">
+            </div>
+
+            <div id="r-side">
+                <h3>Halaman Registrasi</h3>
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="nama_lengkap">Nama Lengkap</label>
+                        <input type="text" name="nama_lengkap" id="nama_lengkap" placeholder="Masukkan nama Anda" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="nik">NIK</label>
+                        <input type="text" name="nik" id="nik" placeholder="Masukkan 16 digit NIK" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="alamat">Alamat</label>
+                        <input type="text" name="alamat" id="alamat" placeholder="Masukkan alamat lengkap" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="tempat_lahir">Tempat Lahir</label>
+                        <input type="text" name="tempat_lahir" id="tempat_lahir" placeholder="Contoh: Purwokerto" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="tanggal_lahir">Tanggal Lahir</label>
+                        <input type="date" name="tanggal_lahir" id="tanggal_lahir" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="handphone">Handphone</label>
+                        <input type="tel" name="handphone" id="handphone" placeholder="Contoh: 08123456789" required />
+                    </div>
+                    <div class="form-group">
+                        <label>Jenis Kelamin</label>
+                        <div class="radio-group">
+                            <input type="radio" name="jenis_kelamin" id="laki" value="Laki-laki" /> <label for="laki">Laki-laki</label>
+                            <input type="radio" name="jenis_kelamin" id="perempuan" value="Perempuan" /> <label for="perempuan">Perempuan</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="agama">Agama</label>
+                        <select name="agama" id="agama" required>
+                            <option value="">-- Pilih Agama --</option>
+                            <option value="Islam">Islam</option>
+                            <option value="Kristen">Kristen</option>
+                            <option value="Katolik">Katolik</option>
+                            <option value="Hindu">Hindu</option>
+                            <option value="Buddha">Buddha</option>
+                            <option value="Konghucu">Konghucu</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">Daftar Sekarang</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div id="footer">
+            2025 Toko Online Keren. Hak Cipta Dilindungi.
+        </div>
+      
+    </div>
+</body>
+</html>
